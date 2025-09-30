@@ -1,0 +1,212 @@
+/* Nunito Regular (400) */
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Nunito'), local('Nunito-Regular'),
+       url('../assets/fonts/nunito/nunito-v26-latin-regular.woff2') format('woff2'),
+       url('../assets/fonts/nunito/nunito-v26-latin-regular.woff') format('woff');
+}
+
+/* Numans Regular */
+@font-face {
+  font-family: 'Numans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Numans'), local('Numans-Regular'),
+       url('../assets/fonts/numans/numans-v15-latin-regular.woff2') format('woff2'),
+       url('../assets/fonts/numans/numans-v15-latin-regular.woff') format('woff');
+}
+
+/* Poiret One Regular */
+@font-face {
+  font-family: 'Poiret One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Poiret One'), local('PoiretOne-Regular'),
+       url('../assets/fonts/poiret-one/poiret-one-v16-latin-regular.woff2') format('woff2'),
+       url('../assets/fonts/poiret-one/poiret-one-v16-latin-regular.woff') format('woff');
+}
+
+ 
+
+/* --- Body Background --- */
+body {
+  /* Subtle gradient background - replace/comment out if you prefer an image */
+  background: linear-gradient(to bottom right, #e0f2f7, #b2ebf2); /* Light cyan gradient */
+  /* Or keep image with adjustments: */
+  /* background-image: url("../images/pills2.jpg"); */
+  /* background-size: cover; */
+  /* background-repeat: no-repeat; */
+  /* background-position: center center; */
+  /* background-attachment: fixed; /* Optional: keeps image fixed during scroll */
+  min-height: 100vh; /* Use min-height for flexibility */
+  font-family: 'Nunito', sans-serif; /* Use Nunito font */
+  display: flex; /* Helps with vertical centering */
+  align-items: center; /* Vertical centering */
+  justify-content: center; /* Horizontal centering */
+  padding: 15px; /* Add padding for smaller screens */
+}
+
+/* --- Login/Setup Card Styling --- */
+.card {
+  background-color: #ffffff; /* White background */
+  border: none; /* Remove default border */
+  border-radius: 10px; /* Slightly larger radius */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); /* Softer shadow */
+  max-width: 450px; /* Control max width on larger screens */
+  width: 100%; /* Take full width on smaller screens */
+  margin-top: 0; /* Remove top positioning */
+  transform: none; /* Remove transform */
+  overflow: hidden; /* Hide overflow */
+}
+
+.card-body {
+  padding: 2rem; /* Increase padding inside the card body */
+}
+
+.card-footer {
+  background-color: #f8f9fa; /* Light grey footer */
+  border-top: 1px solid #dee2e6;
+  padding: 1rem 2rem;
+}
+
+/* --- Logo/Header Styling --- */
+.logo {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.logo .profile {
+  width: 280px; /* Adjust size */
+  height: 280px;
+  /*border-radius: 1%;*/
+  margin: 0 auto 15px auto; /* Center image */
+  display: block; 
+  /*border: 5px solid #080707; */ /* Optional subtle border */
+}
+
+.logo .logo-caption {
+  font-weight: 700; /* Bolder */
+  color: #000000; /* Dark grey text */
+  margin-bottom: 5px; /* Adjust spacing */
+  font-size: 1.5rem; /* Adjust size */
+}
+
+.logo .logo-caption .tweak {
+  color: #007bff; /* Bootstrap primary blue - change if desired */
+  font-weight: 700;
+}
+
+.logo h2.logo-caption { /* For setup page sub-title */
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.logo p.h5 { /* For setup page description */
+    font-size: 0.95rem;
+    color: #2e2e2f; /* Medium grey text */
+    margin-bottom: 1.5rem;
+}
+
+/* --- Form Element Styling --- */
+.form-group {
+  margin-bottom: 1rem; /* Consistent spacing below form groups */
+}
+
+.input-group-prepend .input-group-text {
+  background-color: #007bff; /* Match tweak color */
+  border: 1px solid #007bff;
+  border-right: none; /* Remove border between icon and input */
+  color: white;
+  border-radius: 0.25rem 0 0 0.25rem; /* Match input radius on left */
+  width: 45px; /* Fixed width for icons */
+  justify-content: center;
+}
+.input-group-prepend .input-group-text i {
+  font-size: 1rem; /* Adjust icon size */
+}
+
+/* Standard Bootstrap inputs */
+.form-control {
+  border: 1px solid #ced4da;
+  color: #495057;
+  background-color: #fff;
+  height: calc(1.5em + 0.75rem + 2px); /* Standard height */
+  padding: 0.375rem 0.75rem;
+  border-radius: 0 0.25rem 0.25rem 0; /* Match icon radius on right */
+}
+.form-control:focus {
+  color: #495057;
+  background-color: #fff;
+  border-color: #86b7fe; /* Bootstrap focus blue */
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25); /* Bootstrap focus shadow */
+}
+.form-control::placeholder {
+  color: #6c757d;
+  opacity: 1;
+}
+
+/* Specific adjustments for prepend */
+.input-group > .form-control {
+    border-left: none; /* Remove left border where icon sits */
+}
+
+/* --- Button Styling --- */
+.btn-custom {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.5rem 1rem; /* More padding */
+  font-size: 1rem;
+  border-radius: 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+  border-color: #0056b3;
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+.btn-custom:focus {
+   box-shadow: 0 0 0 0.25rem rgba(49, 132, 253, 0.5); /* Focus shadow */
+}
+
+/* --- Footer Link Styling --- */
+.card-footer a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.card-footer a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* --- Error Message Styling --- */
+code[id$='_error'] { /* Selects code tags ending with _error */
+  color: #dc3545; /* Bootstrap danger red */
+  font-size: 0.8rem; /* Smaller font size */
+  font-weight: 600;
+  display: block; /* Make it take its own line */
+  margin-top: -0.75rem; /* Pull it up slightly */
+  margin-bottom: 0.75rem; /* Add space below */
+  padding-left: 5px;
+}
+
+/* Hide default number input spinners */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+  -moz-appearance: textfield;
+}
