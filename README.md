@@ -31,8 +31,8 @@ A comprehensive web-based application for managing pharmacy operations, includin
 
 1. **Clone or Download the Repository**:
    ```
-   git clone https://github.com/your-username/pharmacy-management-system.git
-   cd pharmacy-management-system
+   git clone https://github.com/Imran-Ashiq/Pharmacy-Management.git
+   cd Pharmacy-Management
    ```
 
 2. **Setup XAMPP**:
