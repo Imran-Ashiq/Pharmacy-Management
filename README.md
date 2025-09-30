@@ -49,7 +49,7 @@ A comprehensive web-based application for managing pharmacy operations, includin
 
 5. **Deploy the Application**:
    - Copy the project folder to `C:\xampp\htdocs\` (or your XAMPP htdocs directory).
-   - Access the application at `http://localhost/Pharmacy-Management/`.
+   - Access the application at `http://localhost/Pharmacy-Management/login.php`.
 
 ## Usage
 
@@ -89,12 +89,3 @@ Contributions are welcome! Please fork the repository and submit a pull request.
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-For questions or support, please open an issue on GitHub or contact the maintainers.
-
----
-
-**Note**: This is a demo project for educational purposes. Ensure proper security measures (e.g., input validation, password hashing) before deploying in production.</content>
-<filePath>c:\xampp\htdocs\Pharmacy-Management\README.md
